@@ -1,9 +1,3 @@
-"""
-Create descriptive summaries from the cleaned CAIDA Spoofer long table.
-
-Outputs are descriptive counts and percentages. blocked_pct_of_reported uses
-all non-missing reported categories (including 'unknown') as its denominator.
-"""
 from __future__ import annotations
 
 from pathlib import Path

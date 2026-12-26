@@ -1,13 +1,3 @@
-"""
-Download public CAIDA Spoofer sessions through the Hydra JSON-LD API.
-
-Usage:
-    python scripts/01_download_spoofer.py
-    python scripts/01_download_spoofer.py --after 2019-01-01 --before 2026-12-15
-
-The script writes data/raw/spoofer_raw.csv and a small resume-state file.
-It does not overwrite an existing CSV unless --overwrite is supplied.
-"""
 from __future__ import annotations
 
 import argparse

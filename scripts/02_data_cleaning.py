@@ -1,15 +1,3 @@
-"""
-Validate and reshape CAIDA Spoofer session data.
-
-Outputs:
-    data/processed/spoofer_analysis_long.csv
-    data/processed/data_quality_summary.csv
-
-Important:
-- 'unknown' remains a separate reported status.
-- Missing outcomes remain missing; they are never converted to 'blocked'.
-- The long table contains one row per session and test field with an available result.
-"""
 from __future__ import annotations
 
 from pathlib import Path
